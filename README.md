@@ -66,7 +66,7 @@ Subdomains Lookup API lets you get a list of all subdomains related to a given d
 ```go
 
 // Make request to get all subdomains for the domain name.
-subdomainsLookupResp, resp, err := client.Get(ctx, "whoisxmlapi.com")
+subdomainsLookupResp, _, err := client.Get(ctx, "whoisxmlapi.com")
 if err != nil {
     log.Fatal(err)
 }
