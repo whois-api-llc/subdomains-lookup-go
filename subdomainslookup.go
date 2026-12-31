@@ -132,6 +132,10 @@ func (service subdomainsLookupServiceOp) Get(
 		}
 	}
 
+	if respErr := checkResponse(resp.Response); respErr != nil {
+		return nil, resp, respErr
+	}
+
 	return &subdomainsLookupResp.SubdomainsLookupResponse, resp, nil
 }
 
